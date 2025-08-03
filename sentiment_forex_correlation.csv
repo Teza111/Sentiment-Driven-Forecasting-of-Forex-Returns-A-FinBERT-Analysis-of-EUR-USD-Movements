@@ -1,0 +1,4 @@
+,Pretrained_Sentiment_Score,Finetuned_Sentiment_Score,Return
+Pretrained_Sentiment_Score,1.0,-0.1968112754640916,-0.08526314954454145
+Finetuned_Sentiment_Score,-0.1968112754640916,1.0,-0.013010142490938858
+Return,-0.08526314954454145,-0.013010142490938858,1.0

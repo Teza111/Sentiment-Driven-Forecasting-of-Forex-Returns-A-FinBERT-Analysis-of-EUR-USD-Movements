@@ -1,0 +1,4 @@
+,Pretrained_Sentiment_Rolling,Finetuned_Sentiment_Rolling,Return
+Pretrained_Sentiment_Rolling,1.0,-0.23394884125774984,-0.06412284552238917
+Finetuned_Sentiment_Rolling,-0.23394884125774984,1.0,-0.028792258113965182
+Return,-0.06412284552238917,-0.028792258113965182,1.0

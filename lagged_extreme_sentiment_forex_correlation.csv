@@ -1,0 +1,4 @@
+,Pretrained_Sentiment_Lag_1,Finetuned_Sentiment_Lag_1,Return
+Pretrained_Sentiment_Lag_1,1.0,-0.1960628927361871,-0.02111364745214967
+Finetuned_Sentiment_Lag_1,-0.1960628927361871,1.0,-0.01978739961180949
+Return,-0.02111364745214967,-0.01978739961180949,1.0
